@@ -1,0 +1,9 @@
+TIMESTAMP = 1794544941
+SHA256 (yquake2-yquake2remaster-8.71RR16-161-g87bb2ef2_GH0.tar.gz) = 277eed710a6cbf5064f1da2e3b151e251b8e8465026725c00b0c1f55e56d997d
+SIZE (yquake2-yquake2remaster-8.71RR16-161-g87bb2ef2_GH0.tar.gz) = 3918300
+SHA256 (yquake2-xatrix-7b328f2_GH0.tar.gz) = 67f42c9c4c93cfdd15e33849e09b1651c0a98ea7de6c3b082396b652d128dbdd
+SIZE (yquake2-xatrix-7b328f2_GH0.tar.gz) = 330186
+SHA256 (yquake2-rogue-0d252c9_GH0.tar.gz) = ccfcef58f42b7a53206b32ef598c4753118ad9d5dc1a6f22721e61569644bec4
+SIZE (yquake2-rogue-0d252c9_GH0.tar.gz) = 480361
+SHA256 (yquake2-ctf-8927dcb_GH0.tar.gz) = 36573345786e12e2ac53dab1282eb17c9108dd4c59e18568bad7ad23e0a16e82
+SIZE (yquake2-ctf-8927dcb_GH0.tar.gz) = 192206

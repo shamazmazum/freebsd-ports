@@ -1,0 +1,8 @@
+[
+{ type: install
+  message: <<EOM
+Copy rerelease/baseq2 and Q2Game.kpf files from Quake II Remaster into 
+%%LOCALBASE%%/share/quake2 directory.
+EOM
+}
+]
