@@ -34,8 +34,8 @@ lib/sbcl/contrib/sb-rotate-byte.asd
 lib/sbcl/contrib/sb-rotate-byte.fasl
 lib/sbcl/contrib/sb-rt.asd
 lib/sbcl/contrib/sb-rt.fasl
-%%SIMD%%lib/sbcl/contrib/sb-simd.asd
-%%SIMD%%lib/sbcl/contrib/sb-simd.fasl
+lib/sbcl/contrib/sb-simd.asd
+lib/sbcl/contrib/sb-simd.fasl
 lib/sbcl/contrib/sb-simple-streams.asd
 lib/sbcl/contrib/sb-simple-streams.fasl
 lib/sbcl/contrib/sb-sprof.asd
@@ -467,7 +467,6 @@ share/man/man1/sbcl.1.gz
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/vm-typetran.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/globaldb.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/gtn.lisp
-%%SOURCES%%%%DATADIR%%/src/compiler/info-vector.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/int-sset.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/integer-tran.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/ir1-translators.lisp
@@ -480,6 +479,7 @@ share/man/man1/sbcl.1.gz
 %%SOURCES%%%%DATADIR%%/src/compiler/ir2opt.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/ir2tran.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/knownfun.lisp
+%%SOURCES%%%%DATADIR%%/src/compiler/packed-info.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/perfect-hash.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/life.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/locall.lisp
