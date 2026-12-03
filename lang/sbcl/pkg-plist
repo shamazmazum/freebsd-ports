@@ -415,6 +415,7 @@ share/man/man1/sbcl.1.gz
 %%SOURCES%%%%DATADIR%%/src/compiler/callable-args.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/checkgen.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/codegen.lisp
+%%SOURCES%%%%DATADIR%%/src/compiler/combination-match.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/compiler-error.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/constantp.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/constraint-back.lisp
@@ -443,9 +444,9 @@ share/man/man1/sbcl.1.gz
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/core.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/early-objdef.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/early-vm.lisp
+%%SOURCES%%%%DATADIR%%/src/compiler/generic/generic-vops.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/genesis.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/interr.lisp
-%%SOURCES%%%%DATADIR%%/src/compiler/generic/late-nlx.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/late-objdef.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/layout-ids.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/generic/objdef.lisp
@@ -479,6 +480,7 @@ share/man/man1/sbcl.1.gz
 %%SOURCES%%%%DATADIR%%/src/compiler/ir2opt.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/ir2tran.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/knownfun.lisp
+%%SOURCES%%%%DATADIR%%/src/compiler/perfect-hash.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/life.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/locall.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/loongarch64/alloc.lisp
@@ -645,6 +647,7 @@ share/man/man1/sbcl.1.gz
 %%SOURCES%%%%DATADIR%%/src/compiler/srctran.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/sset.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/stack.lisp
+%%SOURCES%%%%DATADIR%%/src/compiler/struct-flags.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/sxhash.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/target-disassem.lisp
 %%SOURCES%%%%DATADIR%%/src/compiler/target-dstate.lisp
