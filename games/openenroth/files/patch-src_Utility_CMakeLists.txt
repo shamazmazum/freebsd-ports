@@ -1,0 +1,12 @@
+--- src/Utility/CMakeLists.txt.orig	2026-12-17 08:09:12 UTC
++++ src/Utility/CMakeLists.txt
+@@ -80,8 +80,7 @@ target_link_libraries(utility
+         Boost::lambda2
+         PRIVATE
+         ztd::text
+-        mio::mio
+-        subprocess::subprocess)
++        mio::mio)
+ 
+ # Tweak ztd buffer size, default is 512Kb, but default stack size of non-main threads on MacOS is also 512Kb.
+ target_compile_definitions(utility PRIVATE ZTD_INTERMEDIATE_BUFFER_SUGGESTED_BYTE_SIZE=65536)

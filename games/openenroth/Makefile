@@ -1,5 +1,5 @@
 PORTNAME=	${GH_PROJECT:[1]:tl}
-PORTVERSION=	g20261011
+PORTVERSION=	g20261217
 CATEGORIES=	games
 
 MAINTAINER=	shamaz.mazum@gmail.com
@@ -16,7 +16,8 @@ BUILD_DEPENDS=	nlohmann-json>0:devel/nlohmann-json \
 		glm>0:math/glm \
 		fast_float>0:math/fast_float \
 		cli11>0:devel/cli11 \
-		magic_enum>0:devel/magic_enum
+		magic_enum>0:devel/magic_enum \
+		${LOCALBASE}/include/subprocess.h:devel/subprocess.h
 
 USES=		cmake gl openal sdl pkgconfig:build dos2unix
 USE_GL=		gl
@@ -47,10 +48,10 @@ GH_PROJECT=	OpenEnroth cmrc:cmrc inifile-cpp:ini \
 		tcpp:tcpp ztd_text:ztd \
 		cmake:ztdcmake idk:ztdidk inline_containers:ztdic encoding_tables:ztdet \
 		cuneicode:ztdcuneicode platform:ztdplatform
-GH_TAGNAME=	e355c99 952ffdd:cmrc 7bb1ec3:ini \
+GH_TAGNAME=	7957450 952ffdd:cmrc 7bb1ec3:ini \
 		8b6b7d8:mio e8e63fe:sv b48d1af:imgui 2a91250:gen 336f76c:sol \
-		97813fb:lua 6446221:luacmake dddfec6:lambda 8041d01:tcpp \
-		c17bbb1:ztd \
+		97813fb:lua 3bc9035:luacmake dddfec6:lambda 8041d01:tcpp \
+		0ec37af:ztd \
 		382e34f:ztdcmake a8f2f9d:ztdidk 80c5acb:ztdic c0c5de5:ztdet \
 		8ed6b88:ztdcuneicode d03b150:ztdplatform
 GH_SUBDIR=	thirdparty/cmrc:cmrc \
